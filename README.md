@@ -1,0 +1,1 @@
+Vatly app full package combining core, ly thuyet, and tro choi. Use within CRA.
